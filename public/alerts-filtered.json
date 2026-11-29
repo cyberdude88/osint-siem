@@ -1,5 +1,49 @@
 [
   {
+    "alert_id": "middleeasteye-9df55c9531dc",
+    "source_id": "middleeasteye",
+    "source": {
+      "source_id": "middleeasteye",
+      "authority_name": "Middle East Eye",
+      "country": "Qatar",
+      "country_code": "QA",
+      "region": "Asia",
+      "authority_type": "public_safety_program",
+      "base_url": "https://www.middleeasteye.net"
+    },
+    "title": "Saudi-led coalition says ballistic missile fired towards Riyadh destroyed",
+    "canonical_url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-ballistic-missile-fired-towards-riyadh",
+    "first_seen": "2026-11-29T00:46:13.000Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
+    "status": "filtered",
+    "category": "public_safety",
+    "severity": "medium",
+    "region_tag": "ME",
+    "lat": 25.01255,
+    "lng": 51.5518,
+    "freshness_hours": 2,
+    "reporting": {
+      "label": "Middle East Eye Tips",
+      "url": "https://www.middleeasteye.net/contact"
+    },
+    "triage": {
+      "relevance_score": 0.4,
+      "threshold": 0.42,
+      "confidence": "low",
+      "disposition": "filtered_review",
+      "publication_type": "public_safety_bulletin",
+      "weak_signals": [
+        "+0.10 contains response/reporting actions",
+        "-0.12 general institutional/news language",
+        "-0.08 weak incident evidence relative to narrative cues"
+      ],
+      "metadata": {
+        "author": "Hilal Saki",
+        "tags": []
+      }
+    }
+  },
+  {
     "alert_id": "laotiantimes-la-c9d28961952f",
     "source_id": "laotiantimes-la",
     "source": {
@@ -14,14 +58,14 @@
     "title": "Changan SDA Pilot Keeps Evolving, with Safety at Its Core",
     "canonical_url": "https://laotiantimes.com/2026/11/28/changan-sda-pilot-keeps-evolving-with-safety-at-its-core/",
     "first_seen": "2026-11-28T05:31:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "LA",
     "lat": 17.64501,
     "lng": 102.55037,
-    "freshness_hours": 16,
+    "freshness_hours": 21,
     "reporting": {
       "label": "Laotian Times Contact",
       "url": "https://laotiantimes.com/contact/"
@@ -46,53 +90,6 @@
     }
   },
   {
-    "alert_id": "postcourier-pg-9cd53d4250a1",
-    "source_id": "postcourier-pg",
-    "source": {
-      "source_id": "postcourier-pg",
-      "authority_name": "Post-Courier PNG",
-      "country": "Papua New Guinea",
-      "country_code": "PG",
-      "region": "Oceania",
-      "authority_type": "public_safety_program",
-      "base_url": "https://www.postcourier.com.pg"
-    },
-    "title": "NGI Forum pushes Regional Autonomy as New Party launches in Kokopo",
-    "canonical_url": "https://www.postcourier.com.pg/ngi-forum-pushes-regional-autonomy-as-new-party-launches-in-kokopo/",
-    "first_seen": "2026-11-28T04:33:50.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
-    "status": "filtered",
-    "category": "public_safety",
-    "severity": "medium",
-    "region_tag": "PG",
-    "lat": -6.79031,
-    "lng": 147.53068,
-    "freshness_hours": 17,
-    "reporting": {
-      "label": "PNG Police",
-      "url": "https://www.rpngc.gov.pg/",
-      "phone": "000 (PNG Emergency)"
-    },
-    "triage": {
-      "relevance_score": 0.4,
-      "threshold": 0.42,
-      "confidence": "low",
-      "disposition": "filtered_review",
-      "publication_type": "public_safety_bulletin",
-      "weak_signals": [
-        "+0.10 contains response/reporting actions",
-        "-0.12 general institutional/news language",
-        "-0.08 weak incident evidence relative to narrative cues"
-      ],
-      "metadata": {
-        "author": "Lamonai Kenny",
-        "tags": [
-          "Top Stories"
-        ]
-      }
-    }
-  },
-  {
     "alert_id": "dailysabah-tr-ca8baf310646",
     "source_id": "dailysabah-tr",
     "source": {
@@ -107,14 +104,14 @@
     "title": "Search underway for 10 children, 3 staff missing in Türkiye's Bolu",
     "canonical_url": "https://www.dailysabah.com/turkiye/search-underway-for-10-children-3-staff-missing-in-turkiyes-bolu/news",
     "first_seen": "2026-11-27T21:26:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "critical",
     "region_tag": "TR",
     "lat": 40.6156,
     "lng": 28.576,
-    "freshness_hours": 24,
+    "freshness_hours": 29,
     "reporting": {
       "label": "Daily Sabah Contact",
       "url": "https://www.dailysabah.com/contact"
@@ -127,49 +124,6 @@
       "publication_type": "public_safety_bulletin",
       "weak_signals": [
         "+0.10 contains response/reporting actions",
-        "-0.12 general institutional/news language",
-        "-0.08 weak incident evidence relative to narrative cues"
-      ],
-      "metadata": {
-        "tags": []
-      }
-    }
-  },
-  {
-    "alert_id": "acled-conflict-monitor-22aea5fe11ef",
-    "source_id": "acled-conflict-monitor",
-    "source": {
-      "source_id": "acled-conflict-monitor",
-      "authority_name": "ACLED Conflict Monitor",
-      "country": "Global",
-      "country_code": "INT",
-      "region": "International",
-      "authority_type": "public_safety_program",
-      "base_url": "https://acleddata.com"
-    },
-    "title": "Virtual Launch | ACLED Conflict and Civil Unrest Index & 2027 Watchlist",
-    "canonical_url": "https://acleddata.com/webinar/virtual-launch-acled-conflict-and-civil-unrest-index-2027-watchlist",
-    "first_seen": "2026-11-28T21:21:14.952Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
-    "status": "filtered",
-    "category": "conflict_monitoring",
-    "severity": "medium",
-    "region_tag": "INT",
-    "lat": 19.67224,
-    "lng": 0.23334,
-    "freshness_hours": 1,
-    "reporting": {
-      "label": "ACLED Data Access",
-      "url": "https://acleddata.com/data-export-tool/"
-    },
-    "triage": {
-      "relevance_score": 0.38,
-      "threshold": 0.42,
-      "confidence": "low",
-      "disposition": "filtered_review",
-      "publication_type": "public_safety_bulletin",
-      "weak_signals": [
-        "+0.08 humanitarian incident/tasking category",
         "-0.12 general institutional/news language",
         "-0.08 weak incident evidence relative to narrative cues"
       ],
@@ -193,7 +147,7 @@
     "title": "ICT4Peace Keynote on Extreme AI Risks and the Road to Geneva 2027 &#8211; New Landscape, New Challenge, A Shared Response",
     "canonical_url": "https://ict4peace.org/activities/ict4peace-keynote-speech-in-wuzhen-on-extreme-ai-risks-and-the-changing-cybersecurity-landscape/",
     "first_seen": "2026-11-05T01:54:56.976Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "humanitarian_tasking",
     "severity": "info",
@@ -236,14 +190,14 @@
     "title": "Iran says it shot down reconnaissance drone over Strait of Hormuz",
     "canonical_url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-it-shot-down-reconnaissance-drone-over-strait-hormuz",
     "first_seen": "2026-11-28T16:38:19.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "ME",
     "lat": 32.45864,
     "lng": 53.46622,
-    "freshness_hours": 5,
+    "freshness_hours": 10,
     "reporting": {
       "label": "Middle East Eye Tips",
       "url": "https://www.middleeasteye.net/contact"
@@ -280,7 +234,7 @@
     "title": "See all News",
     "canonical_url": "https://www.worldbank.org/en/news/all?topic_exact=Education+and+Skills&#x26;displayconttype_exact=Press+Release&#x26;displayconttype_exact=Statement&#x26;displayconttype_exact=Speeches+and+Transcripts&#x26;displayconttype_exact=Factsheet&#x26;displayconttype_exact=Brief&#x26;lang_exact=English",
     "first_seen": "2026-09-28T18:09:48.959Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "education_digital_capacity",
     "severity": "medium",
@@ -309,6 +263,51 @@
     }
   },
   {
+    "alert_id": "nz-police-news-902f6cc7b976",
+    "source_id": "nz-police-news",
+    "source": {
+      "source_id": "nz-police-news",
+      "authority_name": "NZ Police",
+      "country": "New Zealand",
+      "country_code": "NZ",
+      "region": "Oceania",
+      "authority_type": "police",
+      "base_url": "https://www.police.govt.nz"
+    },
+    "title": "Wellington SAR team rescue person in bush while conducting training exercise",
+    "canonical_url": "https://www.police.govt.nz/news/release/wellington-sar-team-rescue-person-bush-while-conducting-training-exercise",
+    "first_seen": "2026-11-28T21:49:11.000Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
+    "status": "filtered",
+    "category": "public_safety",
+    "severity": "medium",
+    "region_tag": "NZ",
+    "lat": -41.42962,
+    "lng": 174.92399,
+    "freshness_hours": 5,
+    "reporting": {
+      "label": "Report to NZ Police",
+      "url": "https://www.police.govt.nz/use-105",
+      "phone": "111 (Emergency) / 105 (Non-emergency)"
+    },
+    "triage": {
+      "relevance_score": 0.36,
+      "threshold": 0.42,
+      "confidence": "low",
+      "disposition": "filtered_review",
+      "publication_type": "law_enforcement",
+      "weak_signals": [
+        "+0.06 law-enforcement source metadata",
+        "-0.12 general institutional/news language",
+        "-0.08 weak incident evidence relative to narrative cues"
+      ],
+      "metadata": {
+        "author": "bnjhy3",
+        "tags": []
+      }
+    }
+  },
+  {
     "alert_id": "nca-uk-78a5bf0637c1",
     "source_id": "nca-uk",
     "source": {
@@ -323,14 +322,14 @@
     "title": "Child rapist sentenced after eight-year campaign of abuse",
     "canonical_url": "https://www.nationalcrimeagency.gov.uk/news/child-rapist-sentenced-after-eight-year-campaign-of-abuse",
     "first_seen": "2026-10-20T13:27:36.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_appeal",
     "severity": "medium",
     "region_tag": "GB",
     "lat": 51.7046,
     "lng": 0.32529,
-    "freshness_hours": 944,
+    "freshness_hours": 949,
     "reporting": {
       "label": "Report to NCA",
       "url": "https://www.nationalcrimeagency.gov.uk/what-we-do/crime-threats/cyber-crime/reporting-cyber-crime",
@@ -356,6 +355,266 @@
     }
   },
   {
+    "alert_id": "yonhap-kr-56bf36fa25b7",
+    "source_id": "yonhap-kr",
+    "source": {
+      "source_id": "yonhap-kr",
+      "authority_name": "Yonhap News Korea",
+      "country": "South Korea",
+      "country_code": "KR",
+      "region": "Asia",
+      "authority_type": "public_safety_program",
+      "base_url": "https://en.yna.co.kr"
+    },
+    "title": "(LEAD) Main blaze of wildfire in Gyeongju contained; no casualties reported",
+    "canonical_url": "https://en.yna.co.kr/view/AEN20261129000351315",
+    "first_seen": "2026-11-29T02:20:21.000Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
+    "status": "filtered",
+    "category": "public_safety",
+    "severity": "medium",
+    "region_tag": "KR",
+    "lat": 37.68302,
+    "lng": 127.33211,
+    "freshness_hours": 1,
+    "reporting": {
+      "label": "Report Crime in South Korea",
+      "url": "https://www.police.go.kr/eng/index.do",
+      "phone": "112 (Emergency)"
+    },
+    "triage": {
+      "relevance_score": 0.34,
+      "threshold": 0.42,
+      "confidence": "low",
+      "disposition": "filtered_review",
+      "publication_type": "news_media",
+      "weak_signals": [
+        "-0.16 publication type leans general-news"
+      ],
+      "metadata": {
+        "author": "Kim Hyun-soo",
+        "tags": []
+      }
+    }
+  },
+  {
+    "alert_id": "yonhap-kr-8e38f6a42842",
+    "source_id": "yonhap-kr",
+    "source": {
+      "source_id": "yonhap-kr",
+      "authority_name": "Yonhap News Korea",
+      "country": "South Korea",
+      "country_code": "KR",
+      "region": "Asia",
+      "authority_type": "public_safety_program",
+      "base_url": "https://en.yna.co.kr"
+    },
+    "title": "Joint team of S. Korean, Cambodian police apprehends 289 scam suspects over past year",
+    "canonical_url": "https://en.yna.co.kr/view/AEN20261129000500315",
+    "first_seen": "2026-11-29T02:00:58.000Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
+    "status": "filtered",
+    "category": "public_safety",
+    "severity": "high",
+    "region_tag": "KR",
+    "lat": 37.92666,
+    "lng": 127.00317,
+    "freshness_hours": 1,
+    "reporting": {
+      "label": "Report Crime in South Korea",
+      "url": "https://www.police.go.kr/eng/index.do",
+      "phone": "112 (Emergency)"
+    },
+    "triage": {
+      "relevance_score": 0.34,
+      "threshold": 0.42,
+      "confidence": "low",
+      "disposition": "filtered_review",
+      "publication_type": "news_media",
+      "weak_signals": [
+        "-0.16 publication type leans general-news"
+      ],
+      "metadata": {
+        "author": "Kim Hyun-soo",
+        "tags": []
+      }
+    }
+  },
+  {
+    "alert_id": "cna-sg-crime-6739669b6d70",
+    "source_id": "cna-sg-crime",
+    "source": {
+      "source_id": "cna-sg-crime",
+      "authority_name": "CNA Singapore Crime",
+      "country": "Singapore",
+      "country_code": "SG",
+      "region": "Asia",
+      "authority_type": "public_safety_program",
+      "base_url": "https://www.channelnewsasia.com"
+    },
+    "title": "‘So happy’: Meet the 5-year-old traditional martial art star who charmed Indonesia&#039;s President Prabowo",
+    "canonical_url": "https://www.channelnewsasia.com/asia/ujang-zhafran-pencak-silat-prabowo-6589276",
+    "first_seen": "2026-11-29T02:00:00.000Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
+    "status": "filtered",
+    "category": "public_safety",
+    "severity": "medium",
+    "region_tag": "SG",
+    "lat": -0.86667,
+    "lng": 113.81218,
+    "freshness_hours": 1,
+    "reporting": {
+      "label": "Report Crime in Singapore",
+      "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
+      "phone": "999 (Emergency) / 1800-255-0000 (Police Hotline)"
+    },
+    "triage": {
+      "relevance_score": 0.34,
+      "threshold": 0.42,
+      "confidence": "low",
+      "disposition": "filtered_review",
+      "publication_type": "news_media",
+      "weak_signals": [
+        "-0.16 publication type leans general-news"
+      ],
+      "metadata": {
+        "tags": [
+          "Asia"
+        ]
+      }
+    }
+  },
+  {
+    "alert_id": "yonhap-kr-0e50f5c307ac",
+    "source_id": "yonhap-kr",
+    "source": {
+      "source_id": "yonhap-kr",
+      "authority_name": "Yonhap News Korea",
+      "country": "South Korea",
+      "country_code": "KR",
+      "region": "Asia",
+      "authority_type": "public_safety_program",
+      "base_url": "https://en.yna.co.kr"
+    },
+    "title": "Household loans rise for 2nd consecutive month in Nov. despite tightened rules",
+    "canonical_url": "https://en.yna.co.kr/view/AEN20261129000400320",
+    "first_seen": "2026-11-29T00:56:19.000Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
+    "status": "filtered",
+    "category": "public_safety",
+    "severity": "medium",
+    "region_tag": "KR",
+    "lat": 37.62454,
+    "lng": 126.69326,
+    "freshness_hours": 1,
+    "reporting": {
+      "label": "Report Crime in South Korea",
+      "url": "https://www.police.go.kr/eng/index.do",
+      "phone": "112 (Emergency)"
+    },
+    "triage": {
+      "relevance_score": 0.34,
+      "threshold": 0.42,
+      "confidence": "low",
+      "disposition": "filtered_review",
+      "publication_type": "news_media",
+      "weak_signals": [
+        "-0.16 publication type leans general-news"
+      ],
+      "metadata": {
+        "author": "Kim Han-joo",
+        "tags": []
+      }
+    }
+  },
+  {
+    "alert_id": "yonhap-kr-558d898ef831",
+    "source_id": "yonhap-kr",
+    "source": {
+      "source_id": "yonhap-kr",
+      "authority_name": "Yonhap News Korea",
+      "country": "South Korea",
+      "country_code": "KR",
+      "region": "Asia",
+      "authority_type": "public_safety_program",
+      "base_url": "https://en.yna.co.kr"
+    },
+    "title": "Wildfire breaks out in Gyeongju, prompting deployment of 10 choppers",
+    "canonical_url": "https://en.yna.co.kr/view/AEN20261129000300315",
+    "first_seen": "2026-11-29T00:38:54.000Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
+    "status": "filtered",
+    "category": "public_safety",
+    "severity": "medium",
+    "region_tag": "KR",
+    "lat": 37.82146,
+    "lng": 126.97462,
+    "freshness_hours": 2,
+    "reporting": {
+      "label": "Report Crime in South Korea",
+      "url": "https://www.police.go.kr/eng/index.do",
+      "phone": "112 (Emergency)"
+    },
+    "triage": {
+      "relevance_score": 0.34,
+      "threshold": 0.42,
+      "confidence": "low",
+      "disposition": "filtered_review",
+      "publication_type": "news_media",
+      "weak_signals": [
+        "-0.16 publication type leans general-news"
+      ],
+      "metadata": {
+        "author": "Kim Hyun-soo",
+        "tags": []
+      }
+    }
+  },
+  {
+    "alert_id": "cna-sg-crime-045f9afc1441",
+    "source_id": "cna-sg-crime",
+    "source": {
+      "source_id": "cna-sg-crime",
+      "authority_name": "CNA Singapore Crime",
+      "country": "Singapore",
+      "country_code": "SG",
+      "region": "Asia",
+      "authority_type": "public_safety_program",
+      "base_url": "https://www.channelnewsasia.com"
+    },
+    "title": "Why China holds the upper hand as Russia pushes for major gas pipeline deal",
+    "canonical_url": "https://www.channelnewsasia.com/east-asia/china-russia-gas-pipeline-power-baikal-6574196",
+    "first_seen": "2026-11-28T22:10:00.000Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
+    "status": "filtered",
+    "category": "public_safety",
+    "severity": "medium",
+    "region_tag": "SG",
+    "lat": 61.43676,
+    "lng": 105.15723,
+    "freshness_hours": 4,
+    "reporting": {
+      "label": "Report Crime in Singapore",
+      "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
+      "phone": "999 (Emergency) / 1800-255-0000 (Police Hotline)"
+    },
+    "triage": {
+      "relevance_score": 0.34,
+      "threshold": 0.42,
+      "confidence": "low",
+      "disposition": "filtered_review",
+      "publication_type": "news_media",
+      "weak_signals": [
+        "-0.16 publication type leans general-news"
+      ],
+      "metadata": {
+        "tags": [
+          "East Asia ,Asia"
+        ]
+      }
+    }
+  },
+  {
     "alert_id": "straitstimes-sg-e2e8b208bfd4",
     "source_id": "straitstimes-sg",
     "source": {
@@ -370,98 +629,14 @@
     "title": "Plans under way to widen Tanah Merah Coast Road near Changi Coast Walk",
     "canonical_url": "https://www.straitstimes.com/singapore/transport/plans-under-way-to-widen-tanah-merah-coast-road-near-changi-coast-walk",
     "first_seen": "2026-11-28T21:00:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "info",
     "region_tag": "SG",
     "lat": 1.13191,
     "lng": 103.88628,
-    "freshness_hours": 1,
-    "reporting": {
-      "label": "Report Crime in Singapore",
-      "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
-      "phone": "999 (Emergency)"
-    },
-    "triage": {
-      "relevance_score": 0.34,
-      "threshold": 0.42,
-      "confidence": "low",
-      "disposition": "filtered_review",
-      "publication_type": "news_media",
-      "weak_signals": [
-        "-0.16 publication type leans general-news"
-      ],
-      "metadata": {
-        "tags": []
-      }
-    }
-  },
-  {
-    "alert_id": "straitstimes-sg-a874744f12a4",
-    "source_id": "straitstimes-sg",
-    "source": {
-      "source_id": "straitstimes-sg",
-      "authority_name": "Straits Times Singapore",
-      "country": "Singapore",
-      "country_code": "SG",
-      "region": "Asia",
-      "authority_type": "public_safety_program",
-      "base_url": "https://www.straitstimes.com"
-    },
-    "title": "Life After... being diagnosed with Haemophilia B at birth",
-    "canonical_url": "https://www.straitstimes.com/singapore/health/life-after-being-diagnosed-with-haemophilia-b-at-birth",
-    "first_seen": "2026-11-28T21:00:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
-    "status": "filtered",
-    "category": "public_safety",
-    "severity": "medium",
-    "region_tag": "SG",
-    "lat": 1.44749,
-    "lng": 103.69196,
-    "freshness_hours": 1,
-    "reporting": {
-      "label": "Report Crime in Singapore",
-      "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
-      "phone": "999 (Emergency)"
-    },
-    "triage": {
-      "relevance_score": 0.34,
-      "threshold": 0.42,
-      "confidence": "low",
-      "disposition": "filtered_review",
-      "publication_type": "news_media",
-      "weak_signals": [
-        "-0.16 publication type leans general-news"
-      ],
-      "metadata": {
-        "tags": []
-      }
-    }
-  },
-  {
-    "alert_id": "straitstimes-sg-ddb79cb8314f",
-    "source_id": "straitstimes-sg",
-    "source": {
-      "source_id": "straitstimes-sg",
-      "authority_name": "Straits Times Singapore",
-      "country": "Singapore",
-      "country_code": "SG",
-      "region": "Asia",
-      "authority_type": "public_safety_program",
-      "base_url": "https://www.straitstimes.com"
-    },
-    "title": "They live on the same street, but their landed homes have different tenures",
-    "canonical_url": "https://www.straitstimes.com/singapore/housing/they-live-on-the-same-street-but-their-landed-homes-have-different-tenures",
-    "first_seen": "2026-11-28T21:00:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
-    "status": "filtered",
-    "category": "public_safety",
-    "severity": "medium",
-    "region_tag": "SG",
-    "lat": 1.47197,
-    "lng": 103.94752,
-    "freshness_hours": 1,
+    "freshness_hours": 5,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -496,14 +671,98 @@
     "title": "IMDA to use mystery shoppers to test social media age checks",
     "canonical_url": "https://www.straitstimes.com/tech/imda-to-use-mystery-shoppers-to-test-social-media-age-checks",
     "first_seen": "2026-11-28T21:00:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 0.8323,
     "lng": 103.86865,
-    "freshness_hours": 1,
+    "freshness_hours": 5,
+    "reporting": {
+      "label": "Report Crime in Singapore",
+      "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
+      "phone": "999 (Emergency)"
+    },
+    "triage": {
+      "relevance_score": 0.34,
+      "threshold": 0.42,
+      "confidence": "low",
+      "disposition": "filtered_review",
+      "publication_type": "news_media",
+      "weak_signals": [
+        "-0.16 publication type leans general-news"
+      ],
+      "metadata": {
+        "tags": []
+      }
+    }
+  },
+  {
+    "alert_id": "straitstimes-sg-a874744f12a4",
+    "source_id": "straitstimes-sg",
+    "source": {
+      "source_id": "straitstimes-sg",
+      "authority_name": "Straits Times Singapore",
+      "country": "Singapore",
+      "country_code": "SG",
+      "region": "Asia",
+      "authority_type": "public_safety_program",
+      "base_url": "https://www.straitstimes.com"
+    },
+    "title": "Life After... being diagnosed with Haemophilia B at birth",
+    "canonical_url": "https://www.straitstimes.com/singapore/health/life-after-being-diagnosed-with-haemophilia-b-at-birth",
+    "first_seen": "2026-11-28T21:00:00.000Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
+    "status": "filtered",
+    "category": "public_safety",
+    "severity": "medium",
+    "region_tag": "SG",
+    "lat": 1.44749,
+    "lng": 103.69196,
+    "freshness_hours": 5,
+    "reporting": {
+      "label": "Report Crime in Singapore",
+      "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
+      "phone": "999 (Emergency)"
+    },
+    "triage": {
+      "relevance_score": 0.34,
+      "threshold": 0.42,
+      "confidence": "low",
+      "disposition": "filtered_review",
+      "publication_type": "news_media",
+      "weak_signals": [
+        "-0.16 publication type leans general-news"
+      ],
+      "metadata": {
+        "tags": []
+      }
+    }
+  },
+  {
+    "alert_id": "straitstimes-sg-ddb79cb8314f",
+    "source_id": "straitstimes-sg",
+    "source": {
+      "source_id": "straitstimes-sg",
+      "authority_name": "Straits Times Singapore",
+      "country": "Singapore",
+      "country_code": "SG",
+      "region": "Asia",
+      "authority_type": "public_safety_program",
+      "base_url": "https://www.straitstimes.com"
+    },
+    "title": "99 v 999: They live on the same S’pore street, but their landed homes have different tenures",
+    "canonical_url": "https://www.straitstimes.com/singapore/housing/they-live-on-the-same-street-but-their-landed-homes-have-different-tenures",
+    "first_seen": "2026-11-28T21:00:00.000Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
+    "status": "filtered",
+    "category": "public_safety",
+    "severity": "medium",
+    "region_tag": "SG",
+    "lat": 1.47197,
+    "lng": 103.94752,
+    "freshness_hours": 5,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -538,14 +797,14 @@
     "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
     "canonical_url": "https://www.scmp.com/news/world/united-states-canada/article/3376157/united-fidelity-bank-seized-biggest-us-bank-failure-2024",
     "first_seen": "2026-11-28T17:46:38.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "HK",
     "lat": 40.26151,
     "lng": -98.59436,
-    "freshness_hours": 4,
+    "freshness_hours": 9,
     "reporting": {
       "label": "Report Crime in Hong Kong",
       "url": "https://www.police.gov.hk/ppp_en/contact_us.html",
@@ -567,6 +826,49 @@
     }
   },
   {
+    "alert_id": "scmp-hk-4a9ba1c2a839",
+    "source_id": "scmp-hk",
+    "source": {
+      "source_id": "scmp-hk",
+      "authority_name": "SCMP Hong Kong",
+      "country": "Hong Kong",
+      "country_code": "HK",
+      "region": "Asia",
+      "authority_type": "public_safety_program",
+      "base_url": "https://www.scmp.com"
+    },
+    "title": "Netanyahu offers to rotate Israel PM role with Eisenkot, let rival go first",
+    "canonical_url": "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first",
+    "first_seen": "2026-11-28T17:33:20.000Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
+    "status": "filtered",
+    "category": "public_safety",
+    "severity": "medium",
+    "region_tag": "HK",
+    "lat": 31.4468,
+    "lng": 35.10035,
+    "freshness_hours": 9,
+    "reporting": {
+      "label": "Report Crime in Hong Kong",
+      "url": "https://www.police.gov.hk/ppp_en/contact_us.html",
+      "phone": "999 (Emergency)"
+    },
+    "triage": {
+      "relevance_score": 0.34,
+      "threshold": 0.42,
+      "confidence": "low",
+      "disposition": "filtered_review",
+      "publication_type": "news_media",
+      "weak_signals": [
+        "-0.16 publication type leans general-news"
+      ],
+      "metadata": {
+        "author": "Agence France-Presse",
+        "tags": []
+      }
+    }
+  },
+  {
     "alert_id": "straitstimes-sg-2126d57729e0",
     "source_id": "straitstimes-sg",
     "source": {
@@ -581,14 +883,14 @@
     "title": "Cathedral choir unites people for peace, hope and faith through music",
     "canonical_url": "https://www.straitstimes.com/singapore/uniting-people-with-peace-hope-and-faith-through-music",
     "first_seen": "2026-11-28T14:00:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 1.33286,
     "lng": 103.38976,
-    "freshness_hours": 7,
+    "freshness_hours": 12,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -623,14 +925,14 @@
     "title": "Thailand to issue ban on exports of chemicals used in Myanmar rare earth mining on Monday",
     "canonical_url": "https://www.channelnewsasia.com/asia/thailand-ban-myanmar-export-chemicals-rare-earth-mining-6589501",
     "first_seen": "2026-11-28T13:23:27.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 15.58616,
     "lng": 100.81083,
-    "freshness_hours": 8,
+    "freshness_hours": 13,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -667,14 +969,14 @@
     "title": "KMT retains Taipei as ruling DPP makes gains in local elections",
     "canonical_url": "https://www.channelnewsasia.com/east-asia/taipei-mayor-reelected-taiwan-election-race-6589471",
     "first_seen": "2026-11-28T13:14:56.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 23.62594,
     "lng": 121.1377,
-    "freshness_hours": 8,
+    "freshness_hours": 13,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -711,14 +1013,14 @@
     "title": "16 years after Sandy Hook school massacre, US court case targets assault weapons ban",
     "canonical_url": "https://www.scmp.com/news/world/united-states-canada/article/3376146/16-years-after-sandy-hook-school-massacre-us-court-case-targets-assault-weapons-ban",
     "first_seen": "2026-11-28T13:12:38.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "HK",
     "lat": 39.78178,
     "lng": -98.00809,
-    "freshness_hours": 8,
+    "freshness_hours": 13,
     "reporting": {
       "label": "Report Crime in Hong Kong",
       "url": "https://www.police.gov.hk/ppp_en/contact_us.html",
@@ -754,14 +1056,14 @@
     "title": "Three Myanmar airstrikes in 3 days leave scores dead",
     "canonical_url": "https://www.channelnewsasia.com/asia/myanmar-airstrike-3-days-scores-dead-6589506",
     "first_seen": "2026-11-28T13:07:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 1.13087,
     "lng": 103.79102,
-    "freshness_hours": 8,
+    "freshness_hours": 13,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -798,14 +1100,14 @@
     "title": "Bedok turns 50: Residents reminisce on heartland charm as neighbourhood sees new estates, amenities",
     "canonical_url": "https://www.straitstimes.com/singapore/bedok-turns-50-residents-reminisce-heartland-charm-as-neighbourhood-sees-new-estates-and-amenities",
     "first_seen": "2026-11-28T12:30:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 1.5926,
     "lng": 103.51035,
-    "freshness_hours": 9,
+    "freshness_hours": 14,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -840,14 +1142,14 @@
     "title": "UK charity honouring WWII veteran to be disbanded after financial controversy",
     "canonical_url": "https://www.scmp.com/news/world/europe/article/3376142/uk-charity-honouring-wwii-veteran-be-disbanded-after-financial-controversy",
     "first_seen": "2026-11-28T12:17:18.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "HK",
     "lat": 22.51723,
     "lng": 113.55629,
-    "freshness_hours": 9,
+    "freshness_hours": 14,
     "reporting": {
       "label": "Report Crime in Hong Kong",
       "url": "https://www.police.gov.hk/ppp_en/contact_us.html",
@@ -883,14 +1185,14 @@
     "title": "Indian police disperse protest outside Meta offices with water cannon",
     "canonical_url": "https://www.channelnewsasia.com/asia/india-meta-police-protest-water-cannon-6589406",
     "first_seen": "2026-11-28T12:17:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 20.4717,
     "lng": 78.61051,
-    "freshness_hours": 9,
+    "freshness_hours": 14,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -927,14 +1229,14 @@
     "title": "Spain’s PM Sanchez makes final bid to head off conservatives and far-right",
     "canonical_url": "https://www.scmp.com/news/world/europe/article/3376131/spains-pm-sanchez-makes-final-bid-head-conservatives-and-far-right",
     "first_seen": "2026-11-28T10:29:52.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "HK",
     "lat": 40.43901,
     "lng": -4.00029,
-    "freshness_hours": 11,
+    "freshness_hours": 16,
     "reporting": {
       "label": "Report Crime in Hong Kong",
       "url": "https://www.police.gov.hk/ppp_en/contact_us.html",
@@ -970,14 +1272,14 @@
     "title": "POSCO workers vote to accept pay deal",
     "canonical_url": "https://en.yna.co.kr/view/AEN20261128001800320",
     "first_seen": "2026-11-28T08:53:50.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "KR",
     "lat": 37.77782,
     "lng": 126.68542,
-    "freshness_hours": 12,
+    "freshness_hours": 18,
     "reporting": {
       "label": "Report Crime in South Korea",
       "url": "https://www.police.go.kr/eng/index.do",
@@ -1013,14 +1315,14 @@
     "title": "India&#039;s bottled-water crackdown widens as new Bisleri sample found with bacteria",
     "canonical_url": "https://www.channelnewsasia.com/asia/india-bisleri-bottled-water-bacteria-6589171",
     "first_seen": "2026-11-28T08:21:46.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 20.48511,
     "lng": 78.74385,
-    "freshness_hours": 13,
+    "freshness_hours": 18,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -1057,14 +1359,14 @@
     "title": "One taken to hospital after Jalan Besar accident involving garbage truck, two cars",
     "canonical_url": "https://www.straitstimes.com/singapore/one-taken-to-hospital-after-jalan-besar-accident-involving-garbage-truck-two-cars",
     "first_seen": "2026-11-28T07:45:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "info",
     "region_tag": "SG",
     "lat": 1.13951,
     "lng": 104.20708,
-    "freshness_hours": 14,
+    "freshness_hours": 19,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -1099,14 +1401,14 @@
     "title": "Rating for Singapore show by British YouTubers Dan and Phil raised to R18",
     "canonical_url": "https://www.straitstimes.com/singapore/rating-for-singapore-show-by-british-youtubers-dan-and-phil-raised-to-r18",
     "first_seen": "2026-11-28T07:30:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 1.59997,
     "lng": 103.84433,
-    "freshness_hours": 14,
+    "freshness_hours": 19,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -1141,14 +1443,14 @@
     "title": "New alliance of five community healthcare bodies to better serve patients with chronic diseases",
     "canonical_url": "https://www.straitstimes.com/singapore/health/new-alliance-of-five-community-healthcare-bodies-to-better-serve-patients-with-chronic-diseases",
     "first_seen": "2026-11-28T07:00:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 1.49083,
     "lng": 103.76389,
-    "freshness_hours": 14,
+    "freshness_hours": 19,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -1183,14 +1485,14 @@
     "title": "(2nd LD) Lee vows all-out efforts to lead AI race at data center groundbreaking in Gangwon",
     "canonical_url": "https://en.yna.co.kr/view/AEN20261128001552315",
     "first_seen": "2026-11-28T06:39:34.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "KR",
     "lat": 37.91242,
     "lng": 127.39996,
-    "freshness_hours": 15,
+    "freshness_hours": 20,
     "reporting": {
       "label": "Report Crime in South Korea",
       "url": "https://www.police.go.kr/eng/index.do",
@@ -1226,14 +1528,14 @@
     "title": "Sarawak state election: GPS wins record 29 seats uncontested on nomination day, as major Peninsular Malaysia parties sit out polls",
     "canonical_url": "https://www.channelnewsasia.com/asia/malaysia-sarawak-state-election-gps-abang-johari-openg-uncontested-6586651",
     "first_seen": "2026-11-28T06:31:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 3.99172,
     "lng": 101.97869,
-    "freshness_hours": 15,
+    "freshness_hours": 20,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -1270,14 +1572,14 @@
     "title": "Singapore teen reportedly faints on plane in China, helped by two doctors on same flight",
     "canonical_url": "https://www.straitstimes.com/singapore/singapore-teen-reportedly-faints-on-plane-in-china-helped-by-two-doctors-on-same-flight",
     "first_seen": "2026-11-28T06:30:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "info",
     "region_tag": "SG",
     "lat": 1.75458,
     "lng": 103.85303,
-    "freshness_hours": 15,
+    "freshness_hours": 20,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -1312,14 +1614,14 @@
     "title": "(LEAD) Spy agency says monitoring developments amid speculation over N.K. leader's possible China visit",
     "canonical_url": "https://en.yna.co.kr/view/AEN20261128000751315",
     "first_seen": "2026-11-28T05:20:13.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "KR",
     "lat": 35.47352,
     "lng": 104.12907,
-    "freshness_hours": 16,
+    "freshness_hours": 21,
     "reporting": {
       "label": "Report Crime in South Korea",
       "url": "https://www.police.go.kr/eng/index.do",
@@ -1355,14 +1657,14 @@
     "title": "Today in Korean history",
     "canonical_url": "https://en.yna.co.kr/view/AEN20261128000800315",
     "first_seen": "2026-11-28T05:00:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "KR",
     "lat": 37.88965,
     "lng": 126.60704,
-    "freshness_hours": 16,
+    "freshness_hours": 21,
     "reporting": {
       "label": "Report Crime in South Korea",
       "url": "https://www.police.go.kr/eng/index.do",
@@ -1398,14 +1700,14 @@
     "title": "(LEAD) Lee vows all-out efforts to lead AI race at data center groundbreaking in Gangwon",
     "canonical_url": "https://en.yna.co.kr/view/AEN20261128001551315",
     "first_seen": "2026-11-28T04:44:36.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "KR",
     "lat": 37.41646,
     "lng": 127.45037,
-    "freshness_hours": 17,
+    "freshness_hours": 22,
     "reporting": {
       "label": "Report Crime in South Korea",
       "url": "https://www.police.go.kr/eng/index.do",
@@ -1441,14 +1743,14 @@
     "title": "Some schools dropping academic talent areas for DSA",
     "canonical_url": "https://www.straitstimes.com/singapore/parenting-education/some-schools-dropping-academic-talent-areas-for-dsa",
     "first_seen": "2026-11-28T04:00:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 1.69296,
     "lng": 103.9265,
-    "freshness_hours": 17,
+    "freshness_hours": 22,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -1483,14 +1785,14 @@
     "title": "Costa Rica bars UN-picked human rights expert on Palestinian territories",
     "canonical_url": "https://www.scmp.com/news/world/americas/article/3376110/costa-rica-bars-un-picked-human-rights-expert-palestinian-territories",
     "first_seen": "2026-11-28T03:27:22.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "HK",
     "lat": 9.87137,
     "lng": -84.04105,
-    "freshness_hours": 18,
+    "freshness_hours": 23,
     "reporting": {
       "label": "Report Crime in Hong Kong",
       "url": "https://www.police.gov.hk/ppp_en/contact_us.html",
@@ -1526,14 +1828,14 @@
     "title": "Lawsuits won&#039;t affect Google&#039;s investments in Malaysia: PM",
     "canonical_url": "https://www.channelnewsasia.com/asia/malaysia-anwar-ibrahim-lawsuits-google-investments-6588976",
     "first_seen": "2026-11-28T02:05:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 3.76562,
     "lng": 101.91831,
-    "freshness_hours": 19,
+    "freshness_hours": 24,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -1570,14 +1872,14 @@
     "title": "Spy agency says monitoring developments amid speculation over N.K. leader's possible China visit",
     "canonical_url": "https://en.yna.co.kr/view/AEN20261128000700315",
     "first_seen": "2026-11-28T01:57:17.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "KR",
     "lat": 35.96775,
     "lng": 104.33037,
-    "freshness_hours": 19,
+    "freshness_hours": 24,
     "reporting": {
       "label": "Report Crime in South Korea",
       "url": "https://www.police.go.kr/eng/index.do",
@@ -1613,14 +1915,14 @@
     "title": "Age is just a number: Seniors take on ‘Hyrox’-style race",
     "canonical_url": "https://www.straitstimes.com/singapore/health/age-is-just-a-number-seniors-take-on-hyrox-style-race",
     "first_seen": "2026-11-28T01:00:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 1.09432,
     "lng": 103.93117,
-    "freshness_hours": 20,
+    "freshness_hours": 25,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -1655,14 +1957,14 @@
     "title": "Stock loans fall to 13-month low amid wild volatility",
     "canonical_url": "https://en.yna.co.kr/view/AEN20261128000600320",
     "first_seen": "2026-11-28T00:52:01.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "info",
     "region_tag": "KR",
     "lat": 37.26397,
     "lng": 127.58043,
-    "freshness_hours": 20,
+    "freshness_hours": 26,
     "reporting": {
       "label": "Report Crime in South Korea",
       "url": "https://www.police.go.kr/eng/index.do",
@@ -1698,14 +2000,14 @@
     "title": "N. Korea, Russia hold economic cooperation meeting, agree to boost joint projects",
     "canonical_url": "https://en.yna.co.kr/view/AEN20261128000500315",
     "first_seen": "2026-11-28T00:44:08.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "KR",
     "lat": 61.40399,
     "lng": 104.87937,
-    "freshness_hours": 21,
+    "freshness_hours": 26,
     "reporting": {
       "label": "Report Crime in South Korea",
       "url": "https://www.police.go.kr/eng/index.do",
@@ -1741,14 +2043,14 @@
     "title": "Top headlines in major S. Korean newspapers",
     "canonical_url": "https://en.yna.co.kr/view/AEN20261128000400315",
     "first_seen": "2026-11-28T00:06:32.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "KR",
     "lat": 37.35446,
     "lng": 126.8637,
-    "freshness_hours": 21,
+    "freshness_hours": 26,
     "reporting": {
       "label": "Report Crime in South Korea",
       "url": "https://www.police.go.kr/eng/index.do",
@@ -1784,14 +2086,14 @@
     "title": "It took 15 years to diagnose Amelia’s condition; she died two years later",
     "canonical_url": "https://www.straitstimes.com/singapore/health/it-took-15-years-to-diagnose-amelias-condition-she-died-two-years-later",
     "first_seen": "2026-11-28T00:00:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 1.08079,
     "lng": 104.00166,
-    "freshness_hours": 21,
+    "freshness_hours": 26,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -1826,14 +2128,14 @@
     "title": "Son of Hamas chief survived Israeli strike, group says",
     "canonical_url": "https://www.scmp.com/news/world/middle-east/article/3376106/son-hamas-chief-survives-israeli-strike-group-says",
     "first_seen": "2026-11-27T23:52:33.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "HK",
     "lat": 22.54817,
     "lng": 113.90461,
-    "freshness_hours": 21,
+    "freshness_hours": 27,
     "reporting": {
       "label": "Report Crime in Hong Kong",
       "url": "https://www.police.gov.hk/ppp_en/contact_us.html",
@@ -1869,14 +2171,14 @@
     "title": "Malaysia is ageing almost as quickly as Japan. Is it ready for the challenge?",
     "canonical_url": "https://www.channelnewsasia.com/cna-insider/insider/malaysia-ageing-quickly-japan-elderly-care-retirement-geriatric-challenge-6588036",
     "first_seen": "2026-11-27T22:00:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 4.07764,
     "lng": 101.86762,
-    "freshness_hours": 23,
+    "freshness_hours": 28,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -1913,14 +2215,14 @@
     "title": "&#039;Nobody is going to help us&#039;: India&#039;s drone and robotics firms face hurdles amid growing military demand",
     "canonical_url": "https://www.channelnewsasia.com/asia/nobody-going-help-us-indias-drone-and-robotics-firms-face-hurdles-amid-growing-military-demand-6587486",
     "first_seen": "2026-11-27T22:00:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 20.98255,
     "lng": 79.00036,
-    "freshness_hours": 23,
+    "freshness_hours": 28,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -1957,14 +2259,14 @@
     "title": "Ukraine says it used laser weapon to shoot down Russian drone for first time",
     "canonical_url": "https://www.scmp.com/news/world/russia-central-asia/article/3376104/ukraine-says-it-used-laser-weapon-shoot-down-russian-drone-first-time",
     "first_seen": "2026-11-27T21:08:33.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "HK",
     "lat": 48.43677,
     "lng": 30.9901,
-    "freshness_hours": 24,
+    "freshness_hours": 29,
     "reporting": {
       "label": "Report Crime in Hong Kong",
       "url": "https://www.police.gov.hk/ppp_en/contact_us.html",
@@ -2000,14 +2302,14 @@
     "title": "Plugging in: How electrification can help South-east Asia’s energy transition",
     "canonical_url": "https://www.straitstimes.com/singapore/environment/plugging-in-how-electrification-can-help-south-east-asias-energy-transition",
     "first_seen": "2026-11-27T21:00:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 1.50849,
     "lng": 103.56873,
-    "freshness_hours": 24,
+    "freshness_hours": 29,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -2042,14 +2344,14 @@
     "title": "Canada’s top court upholds Quebec ban on religious symbols for public servants",
     "canonical_url": "https://www.scmp.com/news/world/united-states-canada/article/3376103/canadas-top-court-upholds-quebec-ban-religious-symbols-public-servants",
     "first_seen": "2026-11-27T20:25:58.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "HK",
     "lat": 39.41603,
     "lng": -98.79764,
-    "freshness_hours": 25,
+    "freshness_hours": 30,
     "reporting": {
       "label": "Report Crime in Hong Kong",
       "url": "https://www.police.gov.hk/ppp_en/contact_us.html",
@@ -2085,14 +2387,14 @@
     "title": "Greater economic integration, peace will be success markers for S’pore as ASEAN chair: Vivian",
     "canonical_url": "https://www.straitstimes.com/singapore/greater-economic-integration-peace-will-be-success-markers-for-spore-as-asean-chair-vivian",
     "first_seen": "2026-11-27T13:28:47.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 1.12178,
     "lng": 103.48937,
-    "freshness_hours": 32,
+    "freshness_hours": 37,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -2127,14 +2429,14 @@
     "title": "Belgium orders Google to stop work on data centre lacking proper permits",
     "canonical_url": "https://www.scmp.com/news/world/europe/article/3376094/belgium-orders-google-stop-work-data-centre-lacking-proper-permits",
     "first_seen": "2026-11-27T13:27:36.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "HK",
     "lat": 50.4347,
     "lng": 4.19133,
-    "freshness_hours": 32,
+    "freshness_hours": 37,
     "reporting": {
       "label": "Report Crime in Hong Kong",
       "url": "https://www.police.gov.hk/ppp_en/contact_us.html",
@@ -2170,14 +2472,14 @@
     "title": "Global fashion brands shift orders from Bangladesh to India amid unrest",
     "canonical_url": "https://www.channelnewsasia.com/asia/global-brands-zara-hm-bangladesh-unrest-india-shift-production-6587826",
     "first_seen": "2026-11-27T13:17:17.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 23.49064,
     "lng": 90.46175,
-    "freshness_hours": 32,
+    "freshness_hours": 37,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -2214,14 +2516,14 @@
     "title": "Death toll in Pakistan building collapse rises to eight",
     "canonical_url": "https://www.channelnewsasia.com/asia/pakistan-karachi-building-collapse-death-toll-rise-6587796",
     "first_seen": "2026-11-27T12:54:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "high",
     "region_tag": "SG",
     "lat": 1.16663,
     "lng": 103.65648,
-    "freshness_hours": 32,
+    "freshness_hours": 38,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -2258,14 +2560,14 @@
     "title": "India&#039;s Modi to revive parliament expansion bill tied to women&#039;s quota, sources say",
     "canonical_url": "https://www.channelnewsasia.com/asia/indias-modi-revive-parliament-expansion-bill-tied-womens-quota-sources-say-6587726",
     "first_seen": "2026-11-27T12:23:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 20.63308,
     "lng": 78.71813,
-    "freshness_hours": 33,
+    "freshness_hours": 38,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -2302,14 +2604,14 @@
     "title": "Fleeing murder suspect crashes into elephant in Sri Lanka",
     "canonical_url": "https://www.channelnewsasia.com/asia/sri-lanka-man-murder-suspect-crash-wild-elephant-6587536",
     "first_seen": "2026-11-27T11:12:14.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "info",
     "region_tag": "SG",
     "lat": 7.59833,
     "lng": 80.57632,
-    "freshness_hours": 34,
+    "freshness_hours": 39,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -2332,49 +2634,6 @@
     }
   },
   {
-    "alert_id": "scmp-hk-8aa656df6883",
-    "source_id": "scmp-hk",
-    "source": {
-      "source_id": "scmp-hk",
-      "authority_name": "SCMP Hong Kong",
-      "country": "Hong Kong",
-      "country_code": "HK",
-      "region": "Asia",
-      "authority_type": "public_safety_program",
-      "base_url": "https://www.scmp.com"
-    },
-    "title": "Why South Korea’s chip boom is now a US tariff trap as a US$350b pledge looms",
-    "canonical_url": "https://www.scmp.com/week-asia/politics/article/3376053/why-south-koreas-chip-boom-now-us-tariff-trap-us350b-pledge-looms",
-    "first_seen": "2026-11-27T11:00:14.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
-    "status": "filtered",
-    "category": "public_safety",
-    "severity": "medium",
-    "region_tag": "HK",
-    "lat": 35.97234,
-    "lng": 127.24518,
-    "freshness_hours": 34,
-    "reporting": {
-      "label": "Report Crime in Hong Kong",
-      "url": "https://www.police.gov.hk/ppp_en/contact_us.html",
-      "phone": "999 (Emergency)"
-    },
-    "triage": {
-      "relevance_score": 0.34,
-      "threshold": 0.42,
-      "confidence": "low",
-      "disposition": "filtered_review",
-      "publication_type": "news_media",
-      "weak_signals": [
-        "-0.16 publication type leans general-news"
-      ],
-      "metadata": {
-        "author": "Park Chan-kyong",
-        "tags": []
-      }
-    }
-  },
-  {
     "alert_id": "cna-sg-crime-64eba99d8f31",
     "source_id": "cna-sg-crime",
     "source": {
@@ -2389,14 +2648,14 @@
     "title": "Asian economies face challenges in navigating new US tariffs: Analysts",
     "canonical_url": "https://www.channelnewsasia.com/asia/asian-economies-face-challenges-navigating-new-us-tariffs-analysts-6587336",
     "first_seen": "2026-11-27T10:34:08.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 1.73528,
     "lng": 103.67248,
-    "freshness_hours": 35,
+    "freshness_hours": 40,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -2433,14 +2692,14 @@
     "title": "(2nd LD) DP lawmaker handed 2-yr suspension of party membership over remarks on Lee",
     "canonical_url": "https://en.yna.co.kr/view/AEN20261127004552315",
     "first_seen": "2026-11-27T10:29:43.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "KR",
     "lat": 37.8886,
     "lng": 127.72198,
-    "freshness_hours": 35,
+    "freshness_hours": 40,
     "reporting": {
       "label": "Report Crime in South Korea",
       "url": "https://www.police.go.kr/eng/index.do",
@@ -2476,14 +2735,14 @@
     "title": "Kakao founder's acquittal finalized as prosecutors decide not to appeal",
     "canonical_url": "https://en.yna.co.kr/view/AEN20261127008800315",
     "first_seen": "2026-11-27T10:08:55.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "KR",
     "lat": 38.0324,
     "lng": 127.21443,
-    "freshness_hours": 35,
+    "freshness_hours": 40,
     "reporting": {
       "label": "Report Crime in South Korea",
       "url": "https://www.police.go.kr/eng/index.do",
@@ -2519,14 +2778,14 @@
     "title": "(LEAD) DP lawmaker handed 'severe' disciplinary action over remarks on Lee",
     "canonical_url": "https://en.yna.co.kr/view/AEN20261127004551315",
     "first_seen": "2026-11-27T09:51:31.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "high",
     "region_tag": "KR",
     "lat": 37.53962,
     "lng": 126.16868,
-    "freshness_hours": 35,
+    "freshness_hours": 41,
     "reporting": {
       "label": "Report Crime in South Korea",
       "url": "https://www.police.go.kr/eng/index.do",
@@ -2562,14 +2821,14 @@
     "title": "Trump Tower planned for Hanoi, sources say",
     "canonical_url": "https://www.channelnewsasia.com/asia/trump-tower-planned-hanoi-6587151",
     "first_seen": "2026-11-27T09:36:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 1.08019,
     "lng": 103.95159,
-    "freshness_hours": 36,
+    "freshness_hours": 41,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -2606,14 +2865,14 @@
     "title": "Taipei mayoral race in spotlight as Taiwan votes in local elections",
     "canonical_url": "https://www.channelnewsasia.com/east-asia/taiwan-elections-taipei-mayor-puma-shen-kaohsiung-6587176",
     "first_seen": "2026-11-27T09:07:42.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 23.85841,
     "lng": 120.9729,
-    "freshness_hours": 36,
+    "freshness_hours": 41,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -2636,50 +2895,6 @@
     }
   },
   {
-    "alert_id": "cna-sg-crime-da363458dd49",
-    "source_id": "cna-sg-crime",
-    "source": {
-      "source_id": "cna-sg-crime",
-      "authority_name": "CNA Singapore Crime",
-      "country": "Singapore",
-      "country_code": "SG",
-      "region": "Asia",
-      "authority_type": "public_safety_program",
-      "base_url": "https://www.channelnewsasia.com"
-    },
-    "title": "China stocks surge most in two years as Beijing vows stronger market support",
-    "canonical_url": "https://www.channelnewsasia.com/business/china-stocks-rally-beijing-stronger-market-support-6586971",
-    "first_seen": "2026-11-27T08:31:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
-    "status": "filtered",
-    "category": "public_safety",
-    "severity": "medium",
-    "region_tag": "SG",
-    "lat": 35.7817,
-    "lng": 104.08862,
-    "freshness_hours": 37,
-    "reporting": {
-      "label": "Report Crime in Singapore",
-      "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
-      "phone": "999 (Emergency) / 1800-255-0000 (Police Hotline)"
-    },
-    "triage": {
-      "relevance_score": 0.34,
-      "threshold": 0.42,
-      "confidence": "low",
-      "disposition": "filtered_review",
-      "publication_type": "news_media",
-      "weak_signals": [
-        "-0.16 publication type leans general-news"
-      ],
-      "metadata": {
-        "tags": [
-          "Business ,East Asia ,Asia"
-        ]
-      }
-    }
-  },
-  {
     "alert_id": "yonhap-kr-70a3fd4db424",
     "source_id": "yonhap-kr",
     "source": {
@@ -2694,14 +2909,14 @@
     "title": "Yonhap News Summary",
     "canonical_url": "https://en.yna.co.kr/view/AEN20261127007600315",
     "first_seen": "2026-11-27T08:30:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "KR",
     "lat": 37.0754,
     "lng": 126.97322,
-    "freshness_hours": 37,
+    "freshness_hours": 42,
     "reporting": {
       "label": "Report Crime in South Korea",
       "url": "https://www.police.go.kr/eng/index.do",
@@ -2723,222 +2938,6 @@
     }
   },
   {
-    "alert_id": "yonhap-kr-8a06a91db1ca",
-    "source_id": "yonhap-kr",
-    "source": {
-      "source_id": "yonhap-kr",
-      "authority_name": "Yonhap News Korea",
-      "country": "South Korea",
-      "country_code": "KR",
-      "region": "Asia",
-      "authority_type": "public_safety_program",
-      "base_url": "https://en.yna.co.kr"
-    },
-    "title": "Shin Min-a says would return for 'The Remarried Empress' Season 2",
-    "canonical_url": "https://en.yna.co.kr/view/AEN20261127007100315",
-    "first_seen": "2026-11-27T08:13:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
-    "status": "filtered",
-    "category": "public_safety",
-    "severity": "medium",
-    "region_tag": "KR",
-    "lat": 37.35692,
-    "lng": 127.12704,
-    "freshness_hours": 37,
-    "reporting": {
-      "label": "Report Crime in South Korea",
-      "url": "https://www.police.go.kr/eng/index.do",
-      "phone": "112 (Emergency)"
-    },
-    "triage": {
-      "relevance_score": 0.34,
-      "threshold": 0.42,
-      "confidence": "low",
-      "disposition": "filtered_review",
-      "publication_type": "news_media",
-      "weak_signals": [
-        "-0.16 publication type leans general-news"
-      ],
-      "metadata": {
-        "author": "Lee Minji",
-        "tags": []
-      }
-    }
-  },
-  {
-    "alert_id": "cna-sg-crime-b730bdd42004",
-    "source_id": "cna-sg-crime",
-    "source": {
-      "source_id": "cna-sg-crime",
-      "authority_name": "CNA Singapore Crime",
-      "country": "Singapore",
-      "country_code": "SG",
-      "region": "Asia",
-      "authority_type": "public_safety_program",
-      "base_url": "https://www.channelnewsasia.com"
-    },
-    "title": "India-US trade agreement nearing completion, says commerce minister",
-    "canonical_url": "https://www.channelnewsasia.com/asia/india-us-trade-agreement-completion-6587096",
-    "first_seen": "2026-11-27T07:56:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
-    "status": "filtered",
-    "category": "public_safety",
-    "severity": "medium",
-    "region_tag": "SG",
-    "lat": 20.74263,
-    "lng": 78.9034,
-    "freshness_hours": 37,
-    "reporting": {
-      "label": "Report Crime in Singapore",
-      "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
-      "phone": "999 (Emergency) / 1800-255-0000 (Police Hotline)"
-    },
-    "triage": {
-      "relevance_score": 0.34,
-      "threshold": 0.42,
-      "confidence": "low",
-      "disposition": "filtered_review",
-      "publication_type": "news_media",
-      "weak_signals": [
-        "-0.16 publication type leans general-news"
-      ],
-      "metadata": {
-        "tags": [
-          "Asia"
-        ]
-      }
-    }
-  },
-  {
-    "alert_id": "yonhap-kr-9e59504fe0e2",
-    "source_id": "yonhap-kr",
-    "source": {
-      "source_id": "yonhap-kr",
-      "authority_name": "Yonhap News Korea",
-      "country": "South Korea",
-      "country_code": "KR",
-      "region": "Asia",
-      "authority_type": "public_safety_program",
-      "base_url": "https://en.yna.co.kr"
-    },
-    "title": "Pan-gov't task force on integration of military academies to set sail next week",
-    "canonical_url": "https://en.yna.co.kr/view/AEN20261127006500315",
-    "first_seen": "2026-11-27T07:54:54.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
-    "status": "filtered",
-    "category": "public_safety",
-    "severity": "medium",
-    "region_tag": "KR",
-    "lat": 37.95904,
-    "lng": 126.84673,
-    "freshness_hours": 37,
-    "reporting": {
-      "label": "Report Crime in South Korea",
-      "url": "https://www.police.go.kr/eng/index.do",
-      "phone": "112 (Emergency)"
-    },
-    "triage": {
-      "relevance_score": 0.34,
-      "threshold": 0.42,
-      "confidence": "low",
-      "disposition": "filtered_review",
-      "publication_type": "news_media",
-      "weak_signals": [
-        "-0.16 publication type leans general-news"
-      ],
-      "metadata": {
-        "author": "Kim Hyun-soo",
-        "tags": []
-      }
-    }
-  },
-  {
-    "alert_id": "yonhap-kr-d824ce1b26d1",
-    "source_id": "yonhap-kr",
-    "source": {
-      "source_id": "yonhap-kr",
-      "authority_name": "Yonhap News Korea",
-      "country": "South Korea",
-      "country_code": "KR",
-      "region": "Asia",
-      "authority_type": "public_safety_program",
-      "base_url": "https://en.yna.co.kr"
-    },
-    "title": "Summary of external news of North Korea this week",
-    "canonical_url": "https://en.yna.co.kr/view/AEN20261127006900315",
-    "first_seen": "2026-11-27T07:40:04.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
-    "status": "filtered",
-    "category": "public_safety",
-    "severity": "medium",
-    "region_tag": "KR",
-    "lat": 37.57471,
-    "lng": 126.70322,
-    "freshness_hours": 38,
-    "reporting": {
-      "label": "Report Crime in South Korea",
-      "url": "https://www.police.go.kr/eng/index.do",
-      "phone": "112 (Emergency)"
-    },
-    "triage": {
-      "relevance_score": 0.34,
-      "threshold": 0.42,
-      "confidence": "low",
-      "disposition": "filtered_review",
-      "publication_type": "news_media",
-      "weak_signals": [
-        "-0.16 publication type leans general-news"
-      ],
-      "metadata": {
-        "author": "Kim Hyun-soo",
-        "tags": []
-      }
-    }
-  },
-  {
-    "alert_id": "yonhap-kr-ed2259b5c5b8",
-    "source_id": "yonhap-kr",
-    "source": {
-      "source_id": "yonhap-kr",
-      "authority_name": "Yonhap News Korea",
-      "country": "South Korea",
-      "country_code": "KR",
-      "region": "Asia",
-      "authority_type": "public_safety_program",
-      "base_url": "https://en.yna.co.kr"
-    },
-    "title": "Summary of domestic news in North Korea this week",
-    "canonical_url": "https://en.yna.co.kr/view/AEN20261127006800315",
-    "first_seen": "2026-11-27T07:39:56.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
-    "status": "filtered",
-    "category": "public_safety",
-    "severity": "medium",
-    "region_tag": "KR",
-    "lat": 37.50681,
-    "lng": 126.65375,
-    "freshness_hours": 38,
-    "reporting": {
-      "label": "Report Crime in South Korea",
-      "url": "https://www.police.go.kr/eng/index.do",
-      "phone": "112 (Emergency)"
-    },
-    "triage": {
-      "relevance_score": 0.34,
-      "threshold": 0.42,
-      "confidence": "low",
-      "disposition": "filtered_review",
-      "publication_type": "news_media",
-      "weak_signals": [
-        "-0.16 publication type leans general-news"
-      ],
-      "metadata": {
-        "author": "Kim Hyun-soo",
-        "tags": []
-      }
-    }
-  },
-  {
     "alert_id": "nhk-jp-3289729a30d1",
     "source_id": "nhk-jp",
     "source": {
@@ -2953,14 +2952,14 @@
     "title": "北日本と東日本中心 9日も大気の状態が非常に不安定の見込み",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html",
     "first_seen": "2026-08-08T06:35:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 35.36195,
     "lng": 139.21591,
-    "freshness_hours": 2695,
+    "freshness_hours": 2700,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -2995,14 +2994,14 @@
     "title": "愛知県内で水難事故相次ぐ 2人死亡",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html",
     "first_seen": "2026-08-08T08:56:28.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 36.02172,
     "lng": 139.70307,
-    "freshness_hours": 2695,
+    "freshness_hours": 2700,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -3037,14 +3036,14 @@
     "title": "台風13号 影響は長時間続く 警戒を 台風15号の動きは?",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html",
     "first_seen": "2026-08-07T16:40:17.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 35.17562,
     "lng": 140.02547,
-    "freshness_hours": 2696,
+    "freshness_hours": 2701,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -3079,14 +3078,14 @@
     "title": "熊本地震 死者1人増える 災害関連死の疑い1人含め 死者39人に",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015199981000.html",
     "first_seen": "2026-08-08T02:44:54.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 35.95857,
     "lng": 139.43485,
-    "freshness_hours": 2697,
+    "freshness_hours": 2702,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -3121,14 +3120,14 @@
     "title": "熊本地震 10年前の地震と隣り合う領域で発生か 専門家分析",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015200121000.html",
     "first_seen": "2026-08-08T11:53:49.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 35.71168,
     "lng": 139.226,
-    "freshness_hours": 2697,
+    "freshness_hours": 2703,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -3163,14 +3162,14 @@
     "title": "ラグビーリーグワン フィジー出身選手が死亡 熱中症疑いで搬送",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015200291000.html",
     "first_seen": "2026-08-08T11:29:37.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 35.44425,
     "lng": 140.27995,
-    "freshness_hours": 2698,
+    "freshness_hours": 2703,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -3205,14 +3204,14 @@
     "title": "お盆休みで下りの混雑ピーク 高速道路や新幹線は",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015199951000.html",
     "first_seen": "2026-08-08T01:59:06.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 35.95571,
     "lng": 140.14618,
-    "freshness_hours": 2699,
+    "freshness_hours": 2704,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -3247,14 +3246,14 @@
     "title": "【動画】Pickup NEWS（8月8日）",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015199551000.html",
     "first_seen": "2026-08-07T22:13:39.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 35.47224,
     "lng": 139.60546,
-    "freshness_hours": 2699,
+    "freshness_hours": 2704,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -3289,14 +3288,14 @@
     "title": "熊本 各地で9日も厳しい暑さに 局地的な雨も土砂災害注意",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015199781000.html",
     "first_seen": "2026-08-07T21:24:12.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 35.72869,
     "lng": 140.48258,
-    "freshness_hours": 2699,
+    "freshness_hours": 2704,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -3331,14 +3330,14 @@
     "title": "【交通影響 8月8日】九州新幹線の現在の状況をまとめました",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015200051000.html",
     "first_seen": "2026-08-08T09:37:29.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 36.09579,
     "lng": 139.0841,
-    "freshness_hours": 2700,
+    "freshness_hours": 2705,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -3373,14 +3372,14 @@
     "title": "熊本県内 避難情報 124か所 6591人が避難【8月8日】",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015200061000.html",
     "first_seen": "2026-08-08T08:52:08.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 35.84575,
     "lng": 139.41065,
-    "freshness_hours": 2700,
+    "freshness_hours": 2706,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -3415,14 +3414,14 @@
     "title": "熊本 氷川町でボランティアが活動開始【8日 被災地の動き】",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015200101000.html",
     "first_seen": "2026-08-08T04:15:31.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 35.64065,
     "lng": 139.44718,
-    "freshness_hours": 2701,
+    "freshness_hours": 2706,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -3457,14 +3456,14 @@
     "title": "8日も猛暑日 熱中症対策徹底を 局地的に大雨のおそれも",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015200031000.html",
     "first_seen": "2026-08-08T03:25:05.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 35.08955,
     "lng": 139.97844,
-    "freshness_hours": 2702,
+    "freshness_hours": 2707,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -3499,14 +3498,14 @@
     "title": "新潟 小千谷「記録的短時間大雨」の気象防災速報を発表",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015200221000.html",
     "first_seen": "2026-08-08T06:47:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 35.4527,
     "lng": 139.59549,
-    "freshness_hours": 2703,
+    "freshness_hours": 2708,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -3541,14 +3540,14 @@
     "title": "新潟 中越で線状降水帯発生のおそれ 直前予測を発表",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015200201000.html",
     "first_seen": "2026-08-08T06:16:55.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 35.44749,
     "lng": 139.89595,
-    "freshness_hours": 2703,
+    "freshness_hours": 2708,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -3583,14 +3582,14 @@
     "title": "千葉 南房総 海水浴場で男性2人が溺れる このうち1人意識なし",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015200141000.html",
     "first_seen": "2026-08-08T04:56:52.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 35.51756,
     "lng": 139.89255,
-    "freshness_hours": 2704,
+    "freshness_hours": 2709,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -3625,14 +3624,14 @@
     "title": "鹿児島 和泊町の避難指示解除",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015200091000.html",
     "first_seen": "2026-08-08T03:58:57.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 35.32919,
     "lng": 139.19483,
-    "freshness_hours": 2705,
+    "freshness_hours": 2710,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -3667,14 +3666,14 @@
     "title": "熊本地震【専門家Q＆A】ボランティア参加するには？注意点は？",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015199991000.html",
     "first_seen": "2026-08-08T03:09:12.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 35.61179,
     "lng": 139.2644,
-    "freshness_hours": 2706,
+    "freshness_hours": 2711,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -3709,14 +3708,14 @@
     "title": "悠仁さま ボーイスカウトのキャンプで豚汁作りや木工体験",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015199941000.html",
     "first_seen": "2026-08-08T02:21:35.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 35.49518,
     "lng": 139.18009,
-    "freshness_hours": 2707,
+    "freshness_hours": 2712,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -3751,14 +3750,14 @@
     "title": "環境省 公費解体円滑化に向け自治体をサポートするチーム発足",
     "canonical_url": "http://www3.nhk.or.jp/news/html/20260808/k10015199731000.html",
     "first_seen": "2026-08-07T22:57:26.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "JP",
     "lat": 36.12259,
     "lng": 139.34434,
-    "freshness_hours": 2710,
+    "freshness_hours": 2715,
     "reporting": {
       "label": "Report to Japan Police",
       "url": "https://www.npa.go.jp/english/index.html",
@@ -3772,178 +3771,6 @@
       "publication_type": "news_media",
       "weak_signals": [
         "-0.16 publication type leans general-news"
-      ],
-      "metadata": {
-        "tags": []
-      }
-    }
-  },
-  {
-    "alert_id": "acled-conflict-monitor-3ad45983838e",
-    "source_id": "acled-conflict-monitor",
-    "source": {
-      "source_id": "acled-conflict-monitor",
-      "authority_name": "ACLED Conflict Monitor",
-      "country": "Global",
-      "country_code": "INT",
-      "region": "International",
-      "authority_type": "public_safety_program",
-      "base_url": "https://acleddata.com"
-    },
-    "title": "Current crises",
-    "canonical_url": "https://acleddata.com/global-analysis/current-crises",
-    "first_seen": "2026-11-28T21:21:14.952Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
-    "status": "filtered",
-    "category": "conflict_monitoring",
-    "severity": "medium",
-    "region_tag": "INT",
-    "lat": 20.40356,
-    "lng": 0.36432,
-    "freshness_hours": 1,
-    "reporting": {
-      "label": "ACLED Data Access",
-      "url": "https://acleddata.com/data-export-tool/"
-    },
-    "triage": {
-      "relevance_score": 0.32,
-      "threshold": 0.42,
-      "confidence": "low",
-      "disposition": "filtered_review",
-      "publication_type": "public_safety_bulletin",
-      "weak_signals": [
-        "+0.08 humanitarian incident/tasking category",
-        "-0.18 opinion/commentary phrasing",
-        "-0.08 weak incident evidence relative to narrative cues"
-      ],
-      "metadata": {
-        "tags": []
-      }
-    }
-  },
-  {
-    "alert_id": "acled-conflict-monitor-757bfea9eca2",
-    "source_id": "acled-conflict-monitor",
-    "source": {
-      "source_id": "acled-conflict-monitor",
-      "authority_name": "ACLED Conflict Monitor",
-      "country": "Global",
-      "country_code": "INT",
-      "region": "International",
-      "authority_type": "public_safety_program",
-      "base_url": "https://acleddata.com"
-    },
-    "title": "Global analysis",
-    "canonical_url": "https://acleddata.com/global-analysis",
-    "first_seen": "2026-11-28T21:21:14.952Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
-    "status": "filtered",
-    "category": "conflict_monitoring",
-    "severity": "medium",
-    "region_tag": "INT",
-    "lat": 20.11506,
-    "lng": -0.4546,
-    "freshness_hours": 1,
-    "reporting": {
-      "label": "ACLED Data Access",
-      "url": "https://acleddata.com/data-export-tool/"
-    },
-    "triage": {
-      "relevance_score": 0.32,
-      "threshold": 0.42,
-      "confidence": "low",
-      "disposition": "filtered_review",
-      "publication_type": "public_safety_bulletin",
-      "weak_signals": [
-        "+0.08 humanitarian incident/tasking category",
-        "-0.18 opinion/commentary phrasing",
-        "-0.08 weak incident evidence relative to narrative cues"
-      ],
-      "metadata": {
-        "tags": []
-      }
-    }
-  },
-  {
-    "alert_id": "acled-conflict-monitor-1aca9a57a734",
-    "source_id": "acled-conflict-monitor",
-    "source": {
-      "source_id": "acled-conflict-monitor",
-      "authority_name": "ACLED Conflict Monitor",
-      "country": "Global",
-      "country_code": "INT",
-      "region": "International",
-      "authority_type": "public_safety_program",
-      "base_url": "https://acleddata.com"
-    },
-    "title": "Webinars",
-    "canonical_url": "https://acleddata.com/global-analysis/events-webinars",
-    "first_seen": "2026-11-28T21:21:14.952Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
-    "status": "filtered",
-    "category": "conflict_monitoring",
-    "severity": "medium",
-    "region_tag": "INT",
-    "lat": 19.7329,
-    "lng": 0.52684,
-    "freshness_hours": 1,
-    "reporting": {
-      "label": "ACLED Data Access",
-      "url": "https://acleddata.com/data-export-tool/"
-    },
-    "triage": {
-      "relevance_score": 0.32,
-      "threshold": 0.42,
-      "confidence": "low",
-      "disposition": "filtered_review",
-      "publication_type": "public_safety_bulletin",
-      "weak_signals": [
-        "+0.08 humanitarian incident/tasking category",
-        "-0.18 opinion/commentary phrasing",
-        "-0.08 weak incident evidence relative to narrative cues"
-      ],
-      "metadata": {
-        "tags": []
-      }
-    }
-  },
-  {
-    "alert_id": "acled-conflict-monitor-fc6e6b02f785",
-    "source_id": "acled-conflict-monitor",
-    "source": {
-      "source_id": "acled-conflict-monitor",
-      "authority_name": "ACLED Conflict Monitor",
-      "country": "Global",
-      "country_code": "INT",
-      "region": "International",
-      "authority_type": "public_safety_program",
-      "base_url": "https://acleddata.com"
-    },
-    "title": "ACLED Podcast",
-    "canonical_url": "https://acleddata.com/conflicts-interest-acled-podcast",
-    "first_seen": "2026-11-28T21:21:14.952Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
-    "status": "filtered",
-    "category": "conflict_monitoring",
-    "severity": "medium",
-    "region_tag": "INT",
-    "lat": 20.16945,
-    "lng": -0.20495,
-    "freshness_hours": 1,
-    "reporting": {
-      "label": "ACLED Data Access",
-      "url": "https://acleddata.com/data-export-tool/"
-    },
-    "triage": {
-      "relevance_score": 0.32,
-      "threshold": 0.42,
-      "confidence": "low",
-      "disposition": "filtered_review",
-      "publication_type": "public_safety_bulletin",
-      "weak_signals": [
-        "+0.08 humanitarian incident/tasking category",
-        "-0.18 opinion/commentary phrasing",
-        "-0.08 weak incident evidence relative to narrative cues"
       ],
       "metadata": {
         "tags": []
@@ -3965,14 +3792,14 @@
     "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
     "canonical_url": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
     "first_seen": "2026-11-27T14:00:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "PH",
     "lat": 12.71361,
     "lng": 121.50627,
-    "freshness_hours": 7,
+    "freshness_hours": 1,
     "reporting": {
       "label": "PNP Philippines Tips",
       "url": "https://www.pnp.gov.ph/",
@@ -4019,7 +3846,7 @@
     "title": "See all Feature Stories",
     "canonical_url": "https://www.worldbank.org/en/news/all?topic_exact=Education+and+Skills&#x26;displayconttype_exact=Feature+Story&#x26;displayconttype_exact=Video&#x26;displayconttype_exact=Results&#x26;displayconttype_exact=Immersive+Story&#x26;displayconttype_exact=Podcast",
     "first_seen": "2026-09-28T18:09:48.959Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "education_digital_capacity",
     "severity": "medium",
@@ -4048,6 +3875,99 @@
     }
   },
   {
+    "alert_id": "postcourier-pg-6bbcc6e8052c",
+    "source_id": "postcourier-pg",
+    "source": {
+      "source_id": "postcourier-pg",
+      "authority_name": "Post-Courier PNG",
+      "country": "Papua New Guinea",
+      "country_code": "PG",
+      "region": "Oceania",
+      "authority_type": "public_safety_program",
+      "base_url": "https://www.postcourier.com.pg"
+    },
+    "title": "Japan and Marshall Islands strengthen maritime security and development partnership",
+    "canonical_url": "https://www.postcourier.com.pg/japan-and-marshall-islands-strengthen-maritime-security-and-development-partnership/",
+    "first_seen": "2026-11-29T01:38:36.000Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
+    "status": "filtered",
+    "category": "public_safety",
+    "severity": "medium",
+    "region_tag": "PG",
+    "lat": 35.96436,
+    "lng": 138.60427,
+    "freshness_hours": 1,
+    "reporting": {
+      "label": "PNG Police",
+      "url": "https://www.rpngc.gov.pg/",
+      "phone": "000 (PNG Emergency)"
+    },
+    "triage": {
+      "relevance_score": 0.3,
+      "threshold": 0.42,
+      "confidence": "medium",
+      "disposition": "filtered_review",
+      "publication_type": "public_safety_bulletin",
+      "weak_signals": [
+        "-0.12 general institutional/news language",
+        "-0.08 weak incident evidence relative to narrative cues"
+      ],
+      "metadata": {
+        "author": "postcourieronline",
+        "tags": [
+          "World",
+          "World News",
+          "Pacific News"
+        ]
+      }
+    }
+  },
+  {
+    "alert_id": "hindustantimes-in-a899137eef42",
+    "source_id": "hindustantimes-in",
+    "source": {
+      "source_id": "hindustantimes-in",
+      "authority_name": "Hindustan Times India",
+      "country": "India",
+      "country_code": "IN",
+      "region": "Asia",
+      "authority_type": "public_safety_program",
+      "base_url": "https://www.hindustantimes.com"
+    },
+    "title": "Aquí wins Golden Peacock for best film, Rahma bags Gandhi Medal",
+    "canonical_url": "https://www.hindustantimes.com/india-news/aqu-wins-golden-peacock-for-best-film-rahma-bags-gandhi-medal-portugal-france-101795893135455.html",
+    "first_seen": "2026-11-28T19:12:14.000Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
+    "status": "filtered",
+    "category": "public_safety",
+    "severity": "medium",
+    "region_tag": "IN",
+    "lat": 39.50241,
+    "lng": -8.51719,
+    "freshness_hours": 7,
+    "reporting": {
+      "label": "Hindustan Times Tips",
+      "url": "https://www.hindustantimes.com/contact-us",
+      "phone": "112 (India Emergency)"
+    },
+    "triage": {
+      "relevance_score": 0.3,
+      "threshold": 0.42,
+      "confidence": "medium",
+      "disposition": "filtered_review",
+      "publication_type": "public_safety_bulletin",
+      "weak_signals": [
+        "-0.12 general institutional/news language",
+        "-0.08 weak incident evidence relative to narrative cues"
+      ],
+      "metadata": {
+        "tags": [
+          "india-news"
+        ]
+      }
+    }
+  },
+  {
     "alert_id": "middleeasteye-097c99a83263",
     "source_id": "middleeasteye",
     "source": {
@@ -4062,14 +3982,14 @@
     "title": "Doctors Without Borders condemns Israeli drone strike that killed two staff in Gaza",
     "canonical_url": "https://www.middleeasteye.net/live-blog/live-blog-update/doctors-without-borders-condemns-israeli-drone-strike-killed-two-staff",
     "first_seen": "2026-11-28T18:12:48.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "ME",
     "lat": 25.4994,
     "lng": 51.24473,
-    "freshness_hours": 3,
+    "freshness_hours": 8,
     "reporting": {
       "label": "Middle East Eye Tips",
       "url": "https://www.middleeasteye.net/contact"
@@ -4105,14 +4025,14 @@
     "title": "India, Denmark Agree On 5-Year Green Partnership Roadmap",
     "canonical_url": "https://www.ndtv.com/india-news/india-denmark-agree-on-5-year-green-partnership-roadmap-12390274#publisher=newsstand",
     "first_seen": "2026-11-28T17:19:20.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "info",
     "region_tag": "IN",
     "lat": 56.35385,
     "lng": 10.19884,
-    "freshness_hours": 4,
+    "freshness_hours": 9,
     "reporting": {
       "label": "NDTV News Tips",
       "url": "https://www.ndtv.com/page/contact-us",
@@ -4134,96 +4054,6 @@
     }
   },
   {
-    "alert_id": "middleeasteye-d1828c308a7c",
-    "source_id": "middleeasteye",
-    "source": {
-      "source_id": "middleeasteye",
-      "authority_name": "Middle East Eye",
-      "country": "Qatar",
-      "country_code": "QA",
-      "region": "Asia",
-      "authority_type": "public_safety_program",
-      "base_url": "https://www.middleeasteye.net"
-    },
-    "title": "Pezeshkian announces return of damaged South Pars gas pipelines to production",
-    "canonical_url": "https://www.middleeasteye.net/live-blog/live-blog-update/pezeshkian-announces-return-damaged-south-pars-gas-pipelines-production",
-    "first_seen": "2026-11-28T11:03:43.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
-    "status": "filtered",
-    "category": "public_safety",
-    "severity": "medium",
-    "region_tag": "ME",
-    "lat": 25.03542,
-    "lng": 51.27955,
-    "freshness_hours": 10,
-    "reporting": {
-      "label": "Middle East Eye Tips",
-      "url": "https://www.middleeasteye.net/contact"
-    },
-    "triage": {
-      "relevance_score": 0.3,
-      "threshold": 0.42,
-      "confidence": "medium",
-      "disposition": "filtered_review",
-      "publication_type": "public_safety_bulletin",
-      "weak_signals": [
-        "-0.12 general institutional/news language",
-        "-0.08 weak incident evidence relative to narrative cues"
-      ],
-      "metadata": {
-        "author": "Mee User",
-        "tags": []
-      }
-    }
-  },
-  {
-    "alert_id": "postcourier-pg-5f6527ec0b41",
-    "source_id": "postcourier-pg",
-    "source": {
-      "source_id": "postcourier-pg",
-      "authority_name": "Post-Courier PNG",
-      "country": "Papua New Guinea",
-      "country_code": "PG",
-      "region": "Oceania",
-      "authority_type": "public_safety_program",
-      "base_url": "https://www.postcourier.com.pg"
-    },
-    "title": "New pacific technology association targets AI and digital growth across 22 Island countries",
-    "canonical_url": "https://www.postcourier.com.pg/new-pacific-technology-association-targets-ai-and-digital-growth-across-22-island-countries/",
-    "first_seen": "2026-11-28T04:37:31.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
-    "status": "filtered",
-    "category": "public_safety",
-    "severity": "medium",
-    "region_tag": "PG",
-    "lat": -6.81695,
-    "lng": 147.46707,
-    "freshness_hours": 17,
-    "reporting": {
-      "label": "PNG Police",
-      "url": "https://www.rpngc.gov.pg/",
-      "phone": "000 (PNG Emergency)"
-    },
-    "triage": {
-      "relevance_score": 0.3,
-      "threshold": 0.42,
-      "confidence": "medium",
-      "disposition": "filtered_review",
-      "publication_type": "public_safety_bulletin",
-      "weak_signals": [
-        "-0.12 general institutional/news language",
-        "-0.08 weak incident evidence relative to narrative cues"
-      ],
-      "metadata": {
-        "author": "postcourieronline",
-        "tags": [
-          "World",
-          "#Pacific NEWS"
-        ]
-      }
-    }
-  },
-  {
     "alert_id": "laotiantimes-la-8cda958e2b09",
     "source_id": "laotiantimes-la",
     "source": {
@@ -4238,14 +4068,14 @@
     "title": "Ruko Launches F11PRO 2 Plus (RC4), Bringing an Upgraded Aerial Photography Experience with a 5.5-Inch Touchscreen Controller",
     "canonical_url": "https://laotiantimes.com/2026/11/28/ruko-launches-f11pro-2-plus-rc4-bringing-an-upgraded-aerial-photography-experience-with-a-5-5-inch-touchscreen-controller/",
     "first_seen": "2026-11-27T17:21:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "LA",
     "lat": 17.69475,
     "lng": 102.72182,
-    "freshness_hours": 28,
+    "freshness_hours": 33,
     "reporting": {
       "label": "Laotian Times Contact",
       "url": "https://laotiantimes.com/contact/"
@@ -4283,14 +4113,14 @@
     "title": "Fulum Announces Interim Results",
     "canonical_url": "https://laotiantimes.com/2026/11/27/fulum-announces-interim-results/",
     "first_seen": "2026-11-27T16:05:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "LA",
     "lat": 17.43802,
     "lng": 102.94657,
-    "freshness_hours": 29,
+    "freshness_hours": 34,
     "reporting": {
       "label": "Laotian Times Contact",
       "url": "https://laotiantimes.com/contact/"
@@ -4328,14 +4158,14 @@
     "title": "&#8220;Panyu Action&#8221; Delivers: Overseas Business Becomes GAC&#8217;s Leading Growth Engine with Sixfold Growth in Three Years",
     "canonical_url": "https://laotiantimes.com/2026/11/27/panyu-action-delivers-overseas-business-becomes-gacs-leading-growth-engine-with-sixfold-growth-in-three-years/",
     "first_seen": "2026-11-27T14:54:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "LA",
     "lat": 17.53075,
     "lng": 102.27896,
-    "freshness_hours": 30,
+    "freshness_hours": 36,
     "reporting": {
       "label": "Laotian Times Contact",
       "url": "https://laotiantimes.com/contact/"
@@ -4373,14 +4203,14 @@
     "title": "Second Conference on Development of Beef Cattle Industry Chain Held in Yangxin, Binzhou",
     "canonical_url": "https://laotiantimes.com/2026/11/27/second-conference-on-development-of-beef-cattle-industry-chain-held-in-yangxin-binzhou/",
     "first_seen": "2026-11-27T12:37:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "LA",
     "lat": 18.11173,
     "lng": 103.13627,
-    "freshness_hours": 33,
+    "freshness_hours": 38,
     "reporting": {
       "label": "Laotian Times Contact",
       "url": "https://laotiantimes.com/contact/"
@@ -4418,14 +4248,14 @@
     "title": "The floating classroom teaching kids to protect their environment",
     "canonical_url": "https://www.rnz.co.nz/news/pacific/2787420/the-floating-classroom-teaching-kids-to-protect-their-environment",
     "first_seen": "2026-11-25T21:43:03.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "NZ",
     "lat": -15.51859,
     "lng": 166.5138,
-    "freshness_hours": 72,
+    "freshness_hours": 77,
     "reporting": {
       "label": "RNZ Pacific Contact",
       "url": "https://www.rnz.co.nz/about/contact"
@@ -4446,6 +4276,98 @@
     }
   },
   {
+    "alert_id": "scmp-hk-4c5c78811c23",
+    "source_id": "scmp-hk",
+    "source": {
+      "source_id": "scmp-hk",
+      "authority_name": "SCMP Hong Kong",
+      "country": "Hong Kong",
+      "country_code": "HK",
+      "region": "Asia",
+      "authority_type": "public_safety_program",
+      "base_url": "https://www.scmp.com"
+    },
+    "title": "Iran used Musk’s Starlink in attacks on US forces, report says",
+    "canonical_url": "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says",
+    "first_seen": "2026-11-28T23:54:42.000Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
+    "status": "filtered",
+    "category": "public_safety",
+    "severity": "medium",
+    "region_tag": "HK",
+    "lat": 32.18474,
+    "lng": 53.45249,
+    "freshness_hours": 2,
+    "reporting": {
+      "label": "Report Crime in Hong Kong",
+      "url": "https://www.police.gov.hk/ppp_en/contact_us.html",
+      "phone": "999 (Emergency)"
+    },
+    "triage": {
+      "relevance_score": 0.24,
+      "threshold": 0.42,
+      "confidence": "medium",
+      "disposition": "filtered_review",
+      "publication_type": "news_media",
+      "weak_signals": [
+        "-0.16 publication type leans general-news",
+        "+0.10 contains response/reporting actions",
+        "-0.12 general institutional/news language",
+        "-0.08 weak incident evidence relative to narrative cues"
+      ],
+      "metadata": {
+        "author": "Reuters",
+        "tags": []
+      }
+    }
+  },
+  {
+    "alert_id": "scmp-hk-16f507babba3",
+    "source_id": "scmp-hk",
+    "source": {
+      "source_id": "scmp-hk",
+      "authority_name": "SCMP Hong Kong",
+      "country": "Hong Kong",
+      "country_code": "HK",
+      "region": "Asia",
+      "authority_type": "public_safety_program",
+      "base_url": "https://www.scmp.com"
+    },
+    "title": "International court rejects Argentina’s bid to halt Falklands oil project",
+    "canonical_url": "https://www.scmp.com/news/world/americas/article/3376158/international-court-rejects-argentinas-bid-halt-falklands-oil-project",
+    "first_seen": "2026-11-28T22:27:58.000Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
+    "status": "filtered",
+    "category": "public_safety",
+    "severity": "medium",
+    "region_tag": "HK",
+    "lat": -38.49851,
+    "lng": -63.09689,
+    "freshness_hours": 4,
+    "reporting": {
+      "label": "Report Crime in Hong Kong",
+      "url": "https://www.police.gov.hk/ppp_en/contact_us.html",
+      "phone": "999 (Emergency)"
+    },
+    "triage": {
+      "relevance_score": 0.24,
+      "threshold": 0.42,
+      "confidence": "medium",
+      "disposition": "filtered_review",
+      "publication_type": "news_media",
+      "weak_signals": [
+        "-0.16 publication type leans general-news",
+        "+0.10 contains response/reporting actions",
+        "-0.12 general institutional/news language",
+        "-0.08 weak incident evidence relative to narrative cues"
+      ],
+      "metadata": {
+        "author": "Agence France-Presse",
+        "tags": []
+      }
+    }
+  },
+  {
     "alert_id": "bangkokpost-th-505562432af6",
     "source_id": "bangkokpost-th",
     "source": {
@@ -4460,14 +4382,14 @@
     "title": "Bangchak incident an explosive reminder about zoning",
     "canonical_url": "https://www.bangkokpost.com/opinion/opinion/3362746/bangchak-incident-an-explosive-reminder-about-zoning",
     "first_seen": "2026-11-28T05:48:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "TH",
     "lat": 13.54341,
     "lng": 100.80472,
-    "freshness_hours": 16,
+    "freshness_hours": 21,
     "reporting": {
       "label": "Thailand Police Tips",
       "url": "https://www.royalthaipolice.go.th/",
@@ -4503,14 +4425,14 @@
     "title": "Those who wish to test Türkiye should think twice",
     "canonical_url": "https://www.dailysabah.com/opinion/op-ed/those-who-wish-to-test-turkiye-should-think-twice",
     "first_seen": "2026-11-27T21:05:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "TR",
     "lat": 40.62437,
     "lng": 29.20969,
-    "freshness_hours": 24,
+    "freshness_hours": 29,
     "reporting": {
       "label": "Daily Sabah Contact",
       "url": "https://www.dailysabah.com/contact"
@@ -4545,14 +4467,14 @@
     "title": "Different perspective on Ottoman modernization",
     "canonical_url": "https://www.dailysabah.com/opinion/columns/different-perspective-on-ottoman-modernization",
     "first_seen": "2026-11-27T21:05:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "TR",
     "lat": 41.12347,
     "lng": 29.20067,
-    "freshness_hours": 24,
+    "freshness_hours": 29,
     "reporting": {
       "label": "Daily Sabah Contact",
       "url": "https://www.dailysabah.com/contact"
@@ -4573,51 +4495,6 @@
     }
   },
   {
-    "alert_id": "scmp-hk-4a9ba1c2a839",
-    "source_id": "scmp-hk",
-    "source": {
-      "source_id": "scmp-hk",
-      "authority_name": "SCMP Hong Kong",
-      "country": "Hong Kong",
-      "country_code": "HK",
-      "region": "Asia",
-      "authority_type": "public_safety_program",
-      "base_url": "https://www.scmp.com"
-    },
-    "title": "Netanyahu offers to rotate Israel PM role with Eisenkot, let rival go first",
-    "canonical_url": "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first",
-    "first_seen": "2026-11-28T17:33:20.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
-    "status": "filtered",
-    "category": "public_safety",
-    "severity": "medium",
-    "region_tag": "HK",
-    "lat": 31.4468,
-    "lng": 35.10035,
-    "freshness_hours": 4,
-    "reporting": {
-      "label": "Report Crime in Hong Kong",
-      "url": "https://www.police.gov.hk/ppp_en/contact_us.html",
-      "phone": "999 (Emergency)"
-    },
-    "triage": {
-      "relevance_score": 0.14,
-      "threshold": 0.42,
-      "confidence": "high",
-      "disposition": "filtered_review",
-      "publication_type": "news_media",
-      "weak_signals": [
-        "-0.16 publication type leans general-news",
-        "-0.12 general institutional/news language",
-        "-0.08 weak incident evidence relative to narrative cues"
-      ],
-      "metadata": {
-        "author": "Agence France-Presse",
-        "tags": []
-      }
-    }
-  },
-  {
     "alert_id": "scmp-hk-c25909c07fe8",
     "source_id": "scmp-hk",
     "source": {
@@ -4632,14 +4509,14 @@
     "title": "Afghanistan school explosion kills 7 pupils, over 90 injured",
     "canonical_url": "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured",
     "first_seen": "2026-11-28T11:07:35.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "HK",
     "lat": 61.40908,
     "lng": 105.38792,
-    "freshness_hours": 10,
+    "freshness_hours": 15,
     "reporting": {
       "label": "Report Crime in Hong Kong",
       "url": "https://www.police.gov.hk/ppp_en/contact_us.html",
@@ -4677,14 +4554,14 @@
     "title": "Stomp marks 20th anniversary, puts spotlight on everyday kindness",
     "canonical_url": "https://www.straitstimes.com/singapore/stomp-marks-20th-anniversary-puts-spotlight-on-everyday-kindness",
     "first_seen": "2026-11-28T06:50:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 1.21852,
     "lng": 103.86889,
-    "freshness_hours": 15,
+    "freshness_hours": 20,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -4721,14 +4598,14 @@
     "title": "Lee attends groundbreaking ceremony for major AI data center in Gangwon",
     "canonical_url": "https://en.yna.co.kr/view/AEN20261128001500315",
     "first_seen": "2026-11-28T02:55:02.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "KR",
     "lat": 37.61271,
     "lng": 127.35025,
-    "freshness_hours": 18,
+    "freshness_hours": 23,
     "reporting": {
       "label": "Report Crime in South Korea",
       "url": "https://www.police.go.kr/eng/index.do",
@@ -4766,14 +4643,14 @@
     "title": "A decade after Duterte&#039;s drug war, the Philippines confronts its bloody legacy as ICC trial looms",
     "canonical_url": "https://www.channelnewsasia.com/asia/rodrigo-duterte-war-drugs-former-philippine-president-icc-international-criminal-court-crimes-against-humanity-6587006",
     "first_seen": "2026-11-27T08:43:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "SG",
     "lat": 12.7999,
     "lng": 121.40999,
-    "freshness_hours": 37,
+    "freshness_hours": 42,
     "reporting": {
       "label": "Report Crime in Singapore",
       "url": "https://eservices.police.gov.sg/content/policehubhome/homepage/police-report.html",
@@ -4812,14 +4689,14 @@
     "title": "Geopolitics of East Med redefined: Türkiye-Libya agreement",
     "canonical_url": "https://www.dailysabah.com/opinion/columns/geopolitics-of-east-med-redefined-turkiye-libya-agreement",
     "first_seen": "2026-11-27T21:05:00.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "TR",
     "lat": 41.05057,
     "lng": 28.64838,
-    "freshness_hours": 24,
+    "freshness_hours": 29,
     "reporting": {
       "label": "Daily Sabah Contact",
       "url": "https://www.dailysabah.com/contact"
@@ -4855,14 +4732,14 @@
     "title": "America’s self-defeating affordability politics",
     "canonical_url": "https://www.scmp.com/opinion/world-opinion/article/3375664/americas-self-defeating-affordability-politics",
     "first_seen": "2026-11-27T12:30:05.000Z",
-    "last_seen": "2026-11-28T21:26:55.743Z",
+    "last_seen": "2026-11-29T02:29:14.809Z",
     "status": "filtered",
     "category": "public_safety",
     "severity": "medium",
     "region_tag": "HK",
     "lat": 22.07984,
     "lng": 114.70689,
-    "freshness_hours": 33,
+    "freshness_hours": 38,
     "reporting": {
       "label": "Report Crime in Hong Kong",
       "url": "https://www.police.gov.hk/ppp_en/contact_us.html",
